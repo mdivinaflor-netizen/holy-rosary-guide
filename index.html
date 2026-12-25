@@ -67,6 +67,11 @@ main section{padding-block:26px}
 .w{border-radius:5px}.w.hid{color:transparent;background:var(--line);cursor:pointer;user-select:none}.w.hid.peek{color:var(--bad);background:none}
 .lines{display:grid;gap:8px;margin-top:12px}.lines button{text-align:left;font-weight:600;line-height:1.35;padding:10px 14px}.lines .no{border-color:var(--bad);color:var(--bad)}
 .rate{margin-top:18px;padding-top:16px;border-top:2px solid var(--line)}.rate .row{margin-top:8px}
+.modes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-bottom:16px}@media(max-width:620px){.modes{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.week.drill div{display:grid;place-items:center;min-height:56px;border-radius:12px;font-weight:700;font-size:14px;background:var(--card);border:2px dashed var(--line)}.week.drill [data-set]{background:var(--set);color:var(--onset);border:2px solid var(--set)}.week.drill .now{border:3px solid var(--ink)}
+.sets button:disabled{opacity:.4}.m.got,.lines .got{border-color:var(--ok);color:inherit;opacity:1}.m.got b,.lines .got b{color:var(--ok)}.m.no{border-color:var(--bad)}
+.pair{display:grid;grid-template-columns:clamp(120px,38%,220px) minmax(0,1fr);gap:12px;align-items:center;margin-top:8px}.pair .text{padding:12px 14px;font-size:18px;line-height:1.4;align-self:stretch}.q .wpic{width:100%;margin:0;border-radius:14px}.tiles{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}.tiles .no{border-color:var(--bad);color:var(--bad)}
+form{display:grid;gap:10px;margin-bottom:14px}textarea{font:inherit;font-size:18px;width:100%;padding:12px;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:var(--ink);resize:vertical}mark{background:var(--gold);color:#14244a;border-radius:4px;padding:0 3px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr));gap:14px}
 @media(max-width:520px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.m{font-size:15px}}
 .veil{color:transparent!important;position:relative}.veil *{color:transparent!important}.veil::after{content:"?";position:absolute;inset:0;display:grid;place-items:center;color:var(--blue);font:800 30px "Baloo 2",sans-serif}
@@ -94,6 +99,13 @@ nav{position:absolute;inset:4px max(3vw,calc((100vw - 1080px)/2 + 3vw)) auto aut
 <main id="main"></main>
 <script src="data.js"></script>
 <script src="app.js"></script>
-<script>if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});</script>
+<script>
+if ("serviceWorker" in navigator) {
+  // Show a new version as soon as it is saved, but never in the middle of praying or practising.
+  const had = navigator.serviceWorker.controller;
+  navigator.serviceWorker.addEventListener("controllerchange", () => { if (had && /^(#home)?$/.test(location.hash)) location.reload(); });
+  navigator.serviceWorker.register("sw.js").catch(() => {});
+}
+</script>
 </body>
 </html>

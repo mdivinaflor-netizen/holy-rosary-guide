@@ -17,6 +17,18 @@ const UI = {
  how:["How well do you know it?","Gaano mo na ito kasaulado?","Unsa na nimo kini kasag-ulo?","Daw ano mo na ini kasaulo?"], r0:["Just starting","Nagsisimula pa lang","Bag-o pa nagsugod","Bag-o pa lang"], r1:["Almost there","Malapit na","Hapit na","Malapit na"], r2:["By heart","Kabisado na","Nasag-ulo na","Saulado na"],
  compare:["Compare with","Ihambing sa","Itandi sa","Ipaanggid sa"], none:["No other language","Walang ibang wika","Walay laing pinulongan","Wala sang iban nga hambal"], back:["Back","Bumalik","Balik","Balik"],
  hide:["Hide names","Itago ang mga pangalan","Tagoa ang mga ngalan","Tagua ang mga ngalan"], show:["Show names","Ipakita ang mga pangalan","Ipakita ang mga ngalan","Ipakita ang mga ngalan"], hideHint:["Name each mystery, then tap the picture to check.","Pangalanan ang bawat misteryo, saka pindutin ang larawan.","Nganli ang matag misteryo, unya pislita ang hulagway.","Ngalani ang kada misteryo, dayon pinduta ang laragway."],
+ look:["Look","Tingnan","Tan-awa","Tan-awa"], days7:["Days","Mga araw","Mga adlaw","Mga adlaw"], order5:["Order","Pagkakasunod-sunod","Han-ay","Pagsunod-sunod"], exact:["Exact words","Eksaktong salita","Eksaktong pulong","Eksakto nga tinaga"],
+ dayAsk:["Which mysteries belong to {x}?","Aling mga misteryo ang para sa {x}?","Unsang mga misteryo ang alang sa {x}?","Ano nga mga misteryo ang para sa {x}?"], inOrder:["Monday to Sunday","Lunes hanggang Linggo","Lunes hangtod Domingo","Lunes tubtob Domingo"], mixed:["Mixed-up days","Halo-halong araw","Sinagol nga adlaw","Sinimbog nga adlaw"],
+ trick:["Easy ways to remember","Mga paraan para matandaan","Mga paagi aron mahinumdoman","Mga paagi agud madumduman"],
+ tips:["Monday, Tuesday, Wednesday follow the life of Jesus: joy, sorrow, glory.|Thursday: Light. Jesus gave us the Eucharist on a Thursday.|Friday: Sorrow. Jesus died on a Friday.|Saturday: Joy. It is Mary's day.|Sunday: Glory. Jesus rose on a Sunday.",
+  "Lunes, Martes, Miyerkules: sundan ang buhay ni Jesus — tuwa, hapis, luwalhati.|Huwebes: Liwanag. Huwebes ibinigay ni Jesus ang Eukaristiya.|Biyernes: Hapis. Biyernes namatay si Jesus.|Sabado: Tuwa. Araw ito ni Maria.|Linggo: Luwalhati. Linggo nabuhay na mag-uli si Jesus.",
+  "Lunes, Martes, Miyerkoles: sunda ang kinabuhi ni Jesus — kalipay, kasakit, himaya.|Huwebes: Kahayag. Huwebes gihatag ni Jesus ang Eukaristiya.|Biyernes: Kasakit. Biyernes namatay si Jesus.|Sabado: Kalipay. Adlaw kini ni Maria.|Domingo: Himaya. Domingo nabanhaw si Jesus.",
+  "Lunes, Martes, Miyerkules: sunda ang kabuhi ni Hesus — kalipay, kasakit, himaya.|Huwebes: Kapawa. Huwebes ginhatag ni Hesus ang Eukaristiya.|Biyernes: Kasakit. Biyernes napatay si Hesus.|Sabado: Kalipay. Adlaw ini ni Maria.|Domingo: Himaya. Domingo nabanhaw si Hesus."],
+ ordAsk:["Tap the mysteries in order, from first to fifth.","Pindutin ang mga misteryo mula una hanggang ikalima.","Pislita ang mga misteryo gikan sa una hangtod sa ikalima.","Pinduta ang mga misteryo halin sa nahauna tubtob sa ikalima."], withPic:["With pictures","May larawan","Uban ang hulagway","May laragway"], noPic:["Words only","Salita lang","Pulong lang","Tinaga lang"],
+ buildAsk:["Tap the words to build the exact name. Some words do not belong.","Pindutin ang mga salita para mabuo ang eksaktong pangalan. May mga salitang hindi kasama.","Pislita ang mga pulong aron mabuo ang eksaktong ngalan. Adunay mga pulong nga dili apil.","Pinduta ang mga tinaga agud mabuo ang eksakto nga ngalan. May mga tinaga nga indi upod."],
+ build:["Build it","Buuin","Buoha","Buoa"], type:["Type it","I-type","I-type","I-type"], typeAsk:["Type the name of this mystery from memory.","I-type ang pangalan ng misteryong ito mula sa alaala.","I-type ang ngalan niini nga misteryo gikan sa panumdoman.","I-type ang ngalan sini nga misteryo halin sa panumduman."], check:["Check","Suriin","Susiha","Usisaa"], answer:["Exact name","Eksaktong pangalan","Eksaktong ngalan","Eksakto nga ngalan"], miss:["Missed or different words are marked.","May marka ang mga salitang kulang o naiiba.","Gimarkahan ang mga pulong nga kulang o lahi.","May marka ang mga tinaga nga kulang ukon lain."],
+ perfect:["Perfect, no mistakes!","Perpekto, walang mali!","Perpekto, walay sayop!","Perpekto, wala sing sala!"], slips:["Finished. Mistakes: {x}","Tapos na. Mga mali: {x}","Nahuman na. Mga sayop: {x}","Tapos na. Mga sala: {x}"],
+ qDays:["When do we pray the {x}?","Kailan dinarasal ang {x}?","Kanus-a iampo ang {x}?","San-o ginapangadi ang {x}?"], qNum:["{x}: which is number {n}?","{x}: alin ang ika-{n}?","{x}: hain ang ika-{n}?","{x}: diin ang ika-{n}?"],
  qPic:["Which mystery is this?","Aling misteryo ito?","Unsa kini nga misteryo?","Ano ini nga misteryo?"], qDay:["Which mysteries are prayed on {x}?","Aling mga misteryo ang dinarasal tuwing {x}?","Unsang mga misteryo ang iampo matag {x}?","Ano nga mga misteryo ang ginapangadi kada {x}?"],
  qNext:["Which mystery comes after “{x}”?","Aling misteryo ang kasunod ng “{x}”?","Unsang misteryo ang mosunod sa “{x}”?","Ano nga misteryo ang masunod sa “{x}”?"], qPrayer:["Which prayer comes right after: {x}?","Aling panalangin ang kasunod ng: {x}?","Unsang pag-ampo ang mosunod sa: {x}?","Ano nga pangamuyo ang masunod sa: {x}?"],
  score:["Your score","Ang iyong iskor","Ang imong puntos","Ang imo puntos"], best:["Best","Pinakamataas","Kinatas-an","Pinakamataas"], newQ:["New quiz","Bagong pagsusulit","Bag-ong pasulit","Bag-o nga pasulit"], cont:["Next","Susunod","Sunod","Masunod"],
@@ -25,7 +37,7 @@ const UI = {
  options:["Rosary options","Mga pagpipilian","Mga kapilian","Mga pililian"], which:["Mysteries to pray","Mga misteryong dadasalin","Mga misteryo nga iampo","Mga misteryo nga ipangadi"], words:["Prayer words","Mga salita ng panalangin","Mga pulong sa pag-ampo","Mga tinaga sang pangamuyo"], full:["Show all words","Ipakita lahat","Ipakita tanan","Ipakita tanan"], hint:["First words only","Unang salita lang","Unang pulong lang","Una nga tinaga lang"], hidden:["From memory","Mula sa alaala","Gikan sa panumdoman","Halin sa panumduman"],
  lit:["Litany after the Rosary","Litanya pagkatapos ng Rosaryo","Litanya human sa Rosaryo","Litaniya pagkatapos sang Rosaryo"], yes:["Include","Isama","Iapil","Iupod"], no:["Leave out","Huwag isama","Ayaw iapil","Indi pag-iupod"], restart:["Start over","Magsimula muli","Sugdi pag-usab","Umpisahan liwat"], finish:["Amen. You have finished the Rosary.","Amen. Natapos mo na ang Rosaryo.","Amen. Nahuman na nimo ang Rosaryo.","Amen. Natapos mo na ang Rosaryo."], peek:["Tap to show the words","Pindutin para ipakita","Pislita aron ipakita","Pinduta agud ipakita"]
 };
-let S = {lang:"en",rate:{},best:0,cmp:"",litany:"no",words:"full",pray:null};
+let S = {lang:"en",rate:{},won:{},best:0,cmp:"",litany:"no",words:"full",pray:null};
 try { S = Object.assign(S, JSON.parse(localStorage.getItem("rosary1")||"{}")); } catch(e) {}
 const save = () => { try { localStorage.setItem("rosary1", JSON.stringify(S)); } catch(e) {} };
 const li = () => Math.max(0, LANGS.indexOf(S.lang)), t = k => UI[k][li()], day = i => t("days").split(",")[i];
@@ -57,8 +69,8 @@ function home() {
   + wrap(`<div class="row between"><h2>${t("next")}</h2><button data-go="learn">${t("all")}</button></div><div class="list">${next.map(p=>`<button class="pr" data-go="p-${p}">${pTitle(p)}${dots(p)}</button>`).join("")}</div>`);
   main.querySelectorAll("[data-d]").forEach(b=>b.onclick=()=>{ selDay=+b.dataset.d; home(); });
   $("#goPray").onclick = () => { if (!S.pray || S.pray.set!=k || S.pray.on!=today() || S.pray.step>=steps(k).length) S.pray={set:k,step:0,on:today()}; save(); go("pray"); };
-  $("#goStudy").onclick = () => { mset=k; go("mysteries"); };
-  main.querySelectorAll(".m").forEach(b=>b.onclick=()=>{ mset=k; go("mysteries"); });
+  $("#goStudy").onclick = () => { mset=k; mtab="look"; go("mysteries"); };
+  main.querySelectorAll(".m").forEach(b=>b.onclick=()=>{ mset=k; mtab="look"; go("mysteries"); });
 }
 
 // ---------- learn ----------
@@ -108,24 +120,78 @@ function prayer(p) {
 }
 
 // ---------- mysteries ----------
+let mtab = "look", dayMix = false, ordPic = true, wordMode = "build", G = null; // G = the drill in progress
+const wonKey = tab => S.lang + (tab=="days7" ? "" : mset ?? setFor(new Date().getDay())) + tab;
+const win = tab => { if (!G.slips) { S.won[wonKey(tab)]=1; save(); } };
+const result = () => `<div class="row" style="margin-top:16px"><h3 role="status">${G.slips?t("slips").replace("{x}",G.slips):"★ "+t("perfect")}</h3><button class="go" id="again">${t("again")}</button></div>`;
+const words = x => x.split(/\s+/), plain = w => w.normalize("NFD").replace(/[^\p{L}\p{N}]/gu,"").toLowerCase();
+const redrill = () => { G=null; mysteries(); };
+
+function daysTab() {
+  if (!G) { const o=[1,2,3,4,5,6,0]; G={seq:dayMix?shuffle(o):o,n:0,slips:0,bad:[]}; }
+  const g=G, fin=g.n>=7, now=g.seq[g.n], open=d=>g.seq.indexOf(d)<g.n;
+  return `<div class="tabs"><button data-dm="" aria-pressed="${!dayMix}">${t("inOrder")}</button><button data-dm="1" aria-pressed="${dayMix}">${t("mixed")}</button></div>
+  <div class="week drill">${[1,2,3,4,5,6,0].map(d=>`<div ${open(d)?`data-set="${setFor(d)}"`:""} class="${!fin&&d==now?"now":""}">${day(d).slice(0,3)}</div>`).join("")}</div>
+  ${fin?result():`<h2 style="margin-top:20px">${t("dayAsk").replace("{x}",day(now))}</h2><div class="sets" style="margin-top:14px">${SK.map(k=>`<button data-set="${k}" data-pickset="${k}" ${g.bad.includes(k)?"disabled":""}>${g.bad.includes(k)?"✗ ":""}${SETS[k][S.lang]}</button>`).join("")}</div>`}
+  <div class="text cmp" style="margin-top:22px"><h3>${t("trick")}</h3>${t("tips").split("|").map(x=>`<p>${x}</p>`).join("")}</div>`;
+}
+function orderTab(k) {
+  if (!G) { let mix=shuffle([0,1,2,3,4]); if (mix.every((x,i)=>x==i)) mix.reverse(); G={mix,n:0,slips:0,bad:-1}; }
+  const g=G;
+  return `<p class="muted">${t("ordAsk")}</p><div class="tabs"><button data-op="1" aria-pressed="${ordPic}">${t("withPic")}</button><button data-op="" aria-pressed="${!ordPic}">${t("noPic")}</button></div>
+  <div class="${ordPic?"grid":"lines"}">${g.mix.map(i=>{ const got=i<g.n, c=got?"got":g.bad==i?"no":""; return ordPic?`<button class="m ${c}" data-ord="${i}" ${got?"disabled":""}><img src="${img(k,i)}" alt=""><span>${got?`<b>${i+1}</b>`:""}${mName(k,i)}</span></button>`:`<button class="${c}" data-ord="${i}" ${got?"disabled":""}>${got?`<b>${i+1}. </b>`:""}${mName(k,i)}</button>`; }).join("")}</div>${g.n>=5?result():""}`;
+}
+function newWords(k,i) {
+  const right=words(mName(k,i)), seen=new Set(right.map(plain));
+  const extra=shuffle([0,1,2,3,4].filter(x=>x!=i).flatMap(x=>words(mName(k,x)))).filter(w=>plain(w).length>2&&!seen.has(plain(w))&&seen.add(plain(w))).slice(0,Math.max(2,6-right.length));
+  return {right,tiles:shuffle([...right,...extra]),used:[],bad:-1,typed:null};
+}
+function wordsTab(k) {
+  G ??= {i:0,slips:0,...newWords(k,0)};
+  const g=G, i=g.i, tabs=`<div class="tabs"><button data-wm="build" aria-pressed="${wordMode=="build"}">${t("build")}</button><button data-wm="type" aria-pressed="${wordMode=="type"}">${t("type")}</button></div>`;
+  if (i>=5) return tabs+result();
+  const head=`<div class="row between"><b>${SETS[k][S.lang]}</b><b>${i+1} / 5</b></div>`, pic=`<img class="wpic" src="${img(k,i)}" alt="">`, next=`<button class="go" id="nw" style="margin-top:14px">${t("cont")}</button>`;
+  if (wordMode=="build") { const full=g.used.length==g.right.length;
+    return `${tabs}<p class="muted">${t("buildAsk")}</p><div class="q">${head}<div class="pair">${pic}<div class="text" aria-live="polite">${g.used.map(x=>g.tiles[x]).join(" ")||"…"}${full?" ✓":""}</div></div>${full?next:`<div class="tiles">${g.tiles.map((w,x)=>g.used.includes(x)?"":`<button data-w="${x}" class="${g.bad==x?"no":""}">${w}</button>`).join("")}</div>`}</div>`; }
+  let out="";
+  if (g.typed!=null) { // Longest common run of words, so one missed word does not mark everything after it.
+    const a=g.right.map(plain), b=words(g.typed.trim()).map(plain), L=a.map(()=>[]).concat([[]]), at=(x,y)=>L[x]?.[y]??0;
+    for (let x=a.length-1;x>=0;x--) for (let y=b.length-1;y>=0;y--) L[x][y]=a[x]==b[y]?1+at(x+1,y+1):Math.max(at(x+1,y),at(x,y+1));
+    const hit=new Set(); for (let x=0,y=0;x<a.length&&y<b.length;) { if (a[x]==b[y]) { hit.add(x); x++; y++; } else if (at(x+1,y)>=at(x,y+1)) x++; else y++; }
+    g.ok=hit.size==a.length&&b.length==a.length;
+    out=`<div class="text" role="status"><h3>${g.ok?"✓ "+t("done"):t("answer")}</h3><p>${g.right.map((w,x)=>hit.has(x)?w:`<mark>${w}</mark>`).join(" ")}</p></div>${g.ok?"":`<p class="muted" style="margin-top:8px">${t("miss")}</p>`}<div class="row">${next}${g.ok?"":`<button id="retry" style="margin-top:14px">${t("again")}</button>`}</div>`; }
+  return `${tabs}<div class="q">${head}<form id="tf"><div class="pair">${pic}<label for="typed"><b>${t("typeAsk")}</b></label></div><textarea id="typed" rows="2" autocomplete="off" autocorrect="off" autocapitalize="sentences" spellcheck="false" ${g.typed!=null?"readonly":""}></textarea>${g.typed==null?`<button class="go">${t("check")}</button>`:""}</form>${out}</div>`;
+}
 function mysteries() {
-  const k = mset ?? setFor(new Date().getDay());
-  main.innerHTML = `<section class="hero" data-set="${k}" style="padding-bottom:26px!important"><div class="wrap"><p>${SETS[k].days.map(day).join(" · ")}</p><h1 style="margin-top:8px">${SETS[k][S.lang]}</h1></div></section>`
-  + wrap(`<div class="sets">${SK.map(s=>`<button data-set="${s}" data-s="${s}" aria-pressed="${s==k}">${SETS[s][S.lang]}</button>`).join("")}</div><div class="row" style="margin-bottom:16px"><button id="veil" class="go">${t(veiled?"show":"hide")}</button>${veiled?`<p class="muted">${t("hideHint")}</p>`:""}</div><div class="grid">${MYST[k].map((_,i)=>mCard(k,i,veiled)).join("")}</div>`);
-  main.querySelectorAll("[data-s]").forEach(b=>b.onclick=()=>{ mset=b.dataset.s; mysteries(); });
-  $("#veil").onclick = () => { veiled=!veiled; mysteries(); };
-  main.querySelectorAll(".m").forEach(b=>b.onclick=()=>b.querySelector("span").classList.toggle("veil", veiled && !b.querySelector("span").classList.contains("veil")));
+  const k = mset ?? setFor(new Date().getDay()), star = tab => S.won[wonKey(tab)] ? " ★" : "";
+  const body = mtab=="look" ? `<div class="row" style="margin-bottom:16px"><button id="veil" class="go">${t(veiled?"show":"hide")}</button>${veiled?`<p class="muted">${t("hideHint")}</p>`:""}</div><div class="grid">${MYST[k].map((_,i)=>mCard(k,i,veiled)).join("")}</div>` : mtab=="days7" ? daysTab() : mtab=="order5" ? orderTab(k) : wordsTab(k);
+  main.innerHTML = `<section class="hero" data-set="${mtab=="days7"?"luminous":k}" style="padding-block:18px!important"><div class="wrap">${mtab=="days7"?`<h1>${t("week")}</h1>`:`<p>${SETS[k].days.map(day).join(" · ")}</p><h1 style="margin-top:8px">${SETS[k][S.lang]}</h1>`}</div></section>`
+  + wrap(`<div class="modes">${["look","days7","order5","exact"].map(m=>`<button data-tab="${m}" aria-pressed="${m==mtab}">${t(m)}${m=="look"?"":star(m)}</button>`).join("")}</div>${mtab=="days7"?"":`<div class="sets">${SK.map(s=>`<button data-set="${s}" data-s="${s}" aria-pressed="${s==k}">${SETS[s][S.lang]}</button>`).join("")}</div>`}${body}`);
+  const on = (sel,f) => main.querySelectorAll(sel).forEach(b=>b.onclick=()=>f(b));
+  on("[data-tab]",b=>{ mtab=b.dataset.tab; redrill(); }); on("[data-s]",b=>{ mset=b.dataset.s; redrill(); }); on("#again",redrill);
+  on("#veil",()=>{ veiled=!veiled; mysteries(); });
+  if (mtab=="look") on(".m",b=>{ const s=b.querySelector("span"); s.classList.toggle("veil", veiled && !s.classList.contains("veil")); });
+  on("[data-dm]",b=>{ dayMix=!!b.dataset.dm; redrill(); }); on("[data-op]",b=>{ ordPic=!!b.dataset.op; redrill(); }); on("[data-wm]",b=>{ wordMode=b.dataset.wm; redrill(); });
+  on("[data-pickset]",b=>{ if (b.dataset.pickset==setFor(G.seq[G.n])) { G.n++; G.bad=[]; if (G.n==7) win("days7"); } else { G.slips++; G.bad.push(b.dataset.pickset); } mysteries(); });
+  on("[data-ord]",b=>{ const i=+b.dataset.ord; if (i==G.n) { G.n++; G.bad=-1; if (G.n==5) win("order5"); } else { G.slips++; G.bad=i; } mysteries(); });
+  on("[data-w]",b=>{ const x=+b.dataset.w; if (G.tiles[x]==G.right[G.used.length]) { G.used.push(x); G.bad=-1; } else { G.slips++; G.bad=x; } mysteries(); });
+  on("#nw",()=>{ const i=G.i+1; if (i<5) Object.assign(G,newWords(k,i),{i}); else { G.i=5; win("exact"); } mysteries(); });
+  on("#retry",()=>{ G.typed=null; mysteries(); $("#typed").focus(); });
+  if ($("#tf")) { $("#typed").value=G.typed??G.draft??""; $("#typed").oninput=e=>{ G.draft=e.target.value; };
+    $("#tf").onsubmit=e=>{ e.preventDefault(); const v=$("#typed").value; if (!v.trim()) return; G.typed=v; G.draft=""; mysteries(); if (!G.ok) G.slips++; }; }
 }
 
 // ---------- quiz ----------
 function makeQuiz() {
   const all = SK.flatMap(k=>[0,1,2,3,4].map(i=>[k,i])), key = ([k,i]) => k+i;
   // Questions hold ids, not words, so changing language mid-quiz translates them.
-  const pics = shuffle(all).slice(0,4).map(a=>({q:"qPic",pic:a,kind:"m",ok:a,opts:shuffle([a,...shuffle(all.filter(x=>key(x)!=key(a))).slice(0,3)])}));
+  const pics = shuffle(all).slice(0,3).map(a=>({q:"qPic",pic:a,kind:"m",ok:a,opts:shuffle([a,...shuffle(all.filter(x=>key(x)!=key(a))).slice(0,3)])}));
   const days = shuffle([0,1,2,3,4,5,6]).slice(0,2).map(d=>({q:"qDay",day:d,kind:"s",ok:setFor(d),opts:SK}));
-  const nexts = shuffle(all.filter(a=>a[1]<4)).slice(0,2).map(a=>{ const ok=[a[0],a[1]+1]; return {q:"qNext",after:a,kind:"m",ok,opts:shuffle([ok,...shuffle([0,1,2,3,4].filter(i=>i!=a[1]&&i!=ok[1])).map(i=>[a[0],i])])}; });
-  const seq = shuffle([[["creed"],"father"],[["3mary"],"glory"],[["10mary"],"glory"],[["10mary","glory"],"fatima"],[["sign"],"creed"]]).slice(0,2).map(([x,ok])=>({q:"qPrayer",seq:x,kind:"p",ok,opts:shuffle([ok,...shuffle(ORDER.filter(p=>p!=ok&&p!="mary"&&!x.includes(p))).slice(0,3)])}));
-  quiz = {qs:shuffle([...pics,...days,...nexts,...seq]),n:0,score:0,pick:null};
+  const nexts = shuffle(all.filter(a=>a[1]<4)).slice(0,1).map(a=>{ const ok=[a[0],a[1]+1]; return {q:"qNext",after:a,kind:"m",ok,opts:shuffle([ok,...shuffle([0,1,2,3,4].filter(i=>i!=a[1]&&i!=ok[1])).map(i=>[a[0],i])])}; });
+  const seq = shuffle([[["creed"],"father"],[["3mary"],"glory"],[["10mary"],"glory"],[["10mary","glory"],"fatima"],[["sign"],"creed"]]).slice(0,1).map(([x,ok])=>({q:"qPrayer",seq:x,kind:"p",ok,opts:shuffle([ok,...shuffle(ORDER.filter(p=>p!=ok&&p!="mary"&&!x.includes(p))).slice(0,3)])}));
+  const when = shuffle(SK).slice(0,1).map(k=>({q:"qDays",set:k,kind:"d",ok:k,opts:shuffle(SK)}));
+  const nums = shuffle(all).slice(0,2).map(a=>({q:"qNum",set:a[0],num:a[1]+1,kind:"m",ok:a,opts:shuffle([0,1,2,3,4]).filter((i,_,o)=>i==a[1]||o.filter(x=>x!=a[1]).indexOf(i)<3).map(i=>[a[0],i])}));
+  quiz = {qs:shuffle([...when,...nums,...pics,...days,...nexts,...seq]),n:0,score:0,pick:null};
 }
 function quizView() {
   if (!quiz) makeQuiz();
@@ -134,9 +200,9 @@ function quizView() {
     main.innerHTML = wrap(`<div class="q" style="text-align:center"><img src="img/mary.webp" alt="" style="width:190px"><h1>${z.score} / ${z.qs.length}</h1><p style="margin:10px 0 18px">${z.score>=8?t("done")+" ":""}${t("best")}: ${S.best} / ${z.qs.length}</p><button class="go" id="nq">${t("newQ")}</button></div>`);
     $("#nq").onclick=()=>{ quiz=null; quizView(); }; return;
   }
-  const q = z.qs[z.n], lab = o => q.kind=="m"?mName(...o):q.kind=="s"?SETS[o][S.lang]:pTitle(o), same=(a,b)=>String(a)==String(b);
-  const x = q.day!=null?day(q.day):q.after?mName(...q.after):q.seq?q.seq.map(s=>s.endsWith("mary")?`${s.replace("mary","")} × ${pTitle("mary")}`:pTitle(s)).join(", "):"";
-  main.innerHTML = wrap(`<div class="q"><div class="row between"><b>${z.n+1} / ${z.qs.length}</b><b>${t("score")}: ${z.score}</b></div><div class="bar"><i style="width:${z.n/z.qs.length*100}%"></i></div>${q.pic?`<img src="${img(...q.pic)}" alt="">`:""}<h2>${t(q.q).replace("{x}",x)}</h2><div class="opt">${q.opts.map((o,i)=>`<button data-a="${i}" ${z.pick!=null?"disabled":""} class="${z.pick!=null&&same(o,q.ok)?"yes":z.pick===i?"no":""}">${z.pick!=null&&same(o,q.ok)?"✓ ":z.pick===i?"✗ ":""}${lab(o)}</button>`).join("")}</div>${z.pick!=null?`<button class="go" id="nx">${t("cont")}</button>`:""}</div>`);
+  const q = z.qs[z.n], lab = o => q.kind=="m"?mName(...o):q.kind=="s"?SETS[o][S.lang]:q.kind=="d"?SETS[o].days.map(day).join(", "):pTitle(o), same=(a,b)=>String(a)==String(b);
+  const x = q.set?SETS[q.set][S.lang]:q.day!=null?day(q.day):q.after?mName(...q.after):q.seq?q.seq.map(s=>s.endsWith("mary")?`${s.replace("mary","")} × ${pTitle("mary")}`:pTitle(s)).join(", "):"";
+  main.innerHTML = wrap(`<div class="q"><div class="row between"><b>${z.n+1} / ${z.qs.length}</b><b>${t("score")}: ${z.score}</b></div><div class="bar"><i style="width:${z.n/z.qs.length*100}%"></i></div>${q.pic?`<img src="${img(...q.pic)}" alt="">`:""}<h2>${t(q.q).replace("{x}",x).replace("{n}",q.num)}</h2><div class="opt">${q.opts.map((o,i)=>`<button data-a="${i}" ${z.pick!=null?"disabled":""} class="${z.pick!=null&&same(o,q.ok)?"yes":z.pick===i?"no":""}">${z.pick!=null&&same(o,q.ok)?"✓ ":z.pick===i?"✗ ":""}${lab(o)}</button>`).join("")}</div>${z.pick!=null?`<button class="go" id="nx">${t("cont")}</button>`:""}</div>`);
   main.querySelectorAll("[data-a]").forEach(b=>b.onclick=()=>{ z.pick=+b.dataset.a; if (same(q.opts[z.pick],q.ok)) z.score++; quizView(); $("#nx").focus({preventScroll:true}); $("#nx").scrollIntoView({block:"nearest"}); });
   if ($("#nx")) $("#nx").onclick=()=>{ z.n++; z.pick=null; if (z.n>=z.qs.length&&z.score>S.best) { S.best=z.score; save(); } quizView(); scrollTo(0,0); };
 }
@@ -196,7 +262,7 @@ function pray() {
 const go = h => { if (location.hash=="#"+h) render(); else location.hash=h; };
 function render() {
   let r = location.hash.slice(1); if (!/^(home|learn|mysteries|quiz|pray|p-[a-z]+)$/.test(r) || r.startsWith("p-") && !ORDER.concat("litany").includes(r.slice(2))) r = "home";
-  nav(r); game = null;
+  nav(r); game = null; G = null;
   if (r.startsWith("p-")) prayer(r.slice(2)); else ({home,learn,mysteries,quiz:quizView,pray})[r]();
 }
 main.addEventListener("click", e => { const b=e.target.closest("[data-go]"); if (b) { mode="read"; chunk=0; go(b.dataset.go); } });

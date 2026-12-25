@@ -1,6 +1,6 @@
 // Saves the whole app on the device so it opens without internet.
 // Change VERSION whenever any file changes, so phones fetch the new copy.
-const VERSION = "rosary-1";
+const VERSION = "rosary-2";
 const FILES = ["./", "index.html", "app.js", "data.js", "manifest.webmanifest", "icon-48.png", "icon-180.png", "icon-192.png", "icon-512.png", "img/glorious1.jpg", "img/glorious2.jpg", "img/glorious3.jpg", "img/glorious4.jpg", "img/glorious5.jpg", "img/joyful1.jpg", "img/joyful2.jpg", "img/joyful3.jpg", "img/joyful4.jpg", "img/joyful5.jpg", "img/luminous1.jpg", "img/luminous2.jpg", "img/luminous3.jpg", "img/luminous4.jpg", "img/luminous5.jpg", "img/mary.webp", "img/sorrowful1.jpg", "img/sorrowful2.jpg", "img/sorrowful3.jpg", "img/sorrowful4.jpg", "img/sorrowful5.jpg", "fonts/baloo-600.woff2", "fonts/baloo-700.woff2", "fonts/baloo-800.woff2", "fonts/nunito-400.woff2", "fonts/nunito-600.woff2", "fonts/nunito-700.woff2", "fonts/nunito-800.woff2"];
 self.addEventListener("install", e => e.waitUntil(caches.open(VERSION).then(c => c.addAll(FILES.map(f => new Request(f, {cache:"reload"})))).then(() => self.skipWaiting())));
 self.addEventListener("activate", e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith("rosary-") && k !== VERSION).map(k => caches.delete(k)))).then(() => self.clients.claim())));
